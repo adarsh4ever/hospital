@@ -135,7 +135,7 @@ Neutral Grays
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ai-hospital-management.git
+git clone https://github.com/adarsh4ever/hospital.git
 
 # Navigate to project directory
 cd ai-hospital-management
